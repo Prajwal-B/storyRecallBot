@@ -1,0 +1,11 @@
+cd story-recall-bot
+python -m venv venv
+venv\Scripts\activate
+
+pip install -r requirements.txt
+
+python -m src.main --ingest data/test_stories
+
+python -m src.main --ingest data/test_stories --query "Tell me about the dragon"
+
+python -m src.main --ingest data/test_stories --chat
